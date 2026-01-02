@@ -1,0 +1,249 @@
+/* Weather Details Container */
+.weather-details {
+    background: linear-gradient(145deg, #34495E, #2C3E50); /* Dark gradient background */
+    color: #ecf0f1; 
+    padding: 20px 25px; 
+    border-radius: 12px; 
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    font-family: 'Arial', sans-serif;
+    max-width: 100%; 
+ 
+    position: relative;
+  
+    flex:1 ;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+}
+ 
+.weather-details:hover {
+    transform: translateY(-8px);
+}
+ 
+/* Current Weather Display */
+.current-weather {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px; 
+}
+ 
+.temperature {
+    font-size: 2.2rem; 
+    font-weight: bold;
+    color: #ecf0f1;
+    margin-right: 12px;
+    transition: transform 0.3s ease;
+}
+ 
+.weather-icon {
+    font-size: 2.2rem; 
+    margin-left: 12px;
+    color: #3498db;
+    transition: transform 0.3s ease;
+}
+ 
+.current-weather:hover .temperature,
+.current-weather:hover .weather-icon {
+    transform: scale(1.05); 
+}
+ 
+/* Weather Condition */
+.weather-condition {
+    display: flex;
+    justify-content: space-between;
+    color: #3498db; 
+    margin-top: 15px; 
+}
+ 
+.condition-title {
+    font-weight: bold;
+    font-size: 1rem; 
+}
+ 
+/* Details Text */
+.details p {
+    margin: 2px 0;
+    font-size: 0.9rem;
+    color: #bdc3c7;
+    line-height: 1.5;
+}
+ 
+/* Daily Forecast Buttons */
+.daily-forecast {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0; 
+    gap: 4px;
+    
+}
+ 
+.day-button {
+    background: #2C3E50; /* Dark background for buttons */
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px; 
+    color: #ecf0f1;
+    font-size: 0.9rem; 
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 60px; /* Reduced width */
+}
+ 
+.day-button.active {
+    background: #006400 ;
+    color: #fff;
+}
+ 
+.day-button:hover {
+    background: #25281a;
+    transform: translateY(-3px); 
+}
+ 
+.temp-range {
+    font-size: 0.8rem;
+    margin-top: 5px;
+    color: #bdc3c7;
+}
+ 
+/* Temperature Chart */
+.temperature-chart {
+    background-color: #34495E;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 25px;
+    height: 200px;
+    width: 700px; 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+    margin-left: 10px;
+    
+   
+}
+ 
+.weather-details.dark-mode {
+    background:#333; /* Dark gradient background */
+    color: #ecf0f1;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+    font-family: 'Arial', sans-serif;
+    max-width: 100%;
+ 
+    position: relative;
+ 
+    flex:1 ;
+    overflow: hidden;
+    transition: transform 0.3s ease-in-out;
+}
+ 
+.day-button.dark-mode {
+    
+    border: none;
+    border-radius: 8px;
+    padding: 8px 12px;
+    color: #ecf0f1;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 60px; /* Reduced width */
+}
+ 
+.day-button.active.dark-mode {
+    background: grey ;
+    color: #fff;
+}
+ 
+.temperature-chart.dark-mode {
+    background-color: #333;
+    padding: 15px;
+    border-radius: 12px;
+    margin-top: 25px;
+    height: 200px;
+    width: 700px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+    margin-left: 10px;
+}
+
+ 
+/* Smooth Animation for Weather Data */
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+ 
+.weather-details {
+    animation: fadeIn 0.4s ease-out;
+}
+ 
+/* Button Pulse Animation */
+@keyframes buttonPulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+ 
+.day-button.active {
+    animation: buttonPulse 0.8s infinite;
+}
+ .main-container{
+    display: flex;
+    flex: 1 ;
+    justify-content: space-between;
+
+ }
+.skeleton-container{
+    width: 1200px;
+  height: 300px;
+  background: linear-gradient(90deg, #fef5c9 25%, #96fb96 50%, #fef5c9 75%);
+  background-size: 200% 100%;
+  border-radius: 10px;
+  animation: loading 1.5s infinite ease-in-out;
+}
+@keyframes loading {
+    0% {
+      background-position: 100% 0;
+    }
+    100% {
+      background-position: -100% 0;
+    }
+  }
+/* Responsive Design */
+@media (max-width: 768px) {
+    .weather-details {
+        max-width: 90%; /* Allow more width on smaller screens */
+    }
+ 
+    .daily-forecast {
+        flex-direction: column;
+        align-items: center;
+    }
+ 
+    .day-button {
+        margin-bottom: 10px; /* Add space between stacked buttons */
+        width: 100%; /* Full width for buttons */
+    }
+ 
+    .temperature-chart {
+        height: 110px; /* Adjust chart height for smaller screens */
+    }
+}

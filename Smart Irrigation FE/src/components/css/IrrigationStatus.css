@@ -1,0 +1,98 @@
+.irrigation-status-container {
+  padding: 20px;
+  text-align: center;
+  background: linear-gradient(145deg, #458728, #458728); /* Soft gradient */
+  border-radius: 10px;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+
+  max-width: 250px;
+  flex: 1 1 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.irrigation-status-container:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  background: linear-gradient(145deg, #90fa0e, #90fa0e); /* Darken on hover */
+}
+
+.irrigation-status-btn {
+  padding: 15px;
+  font-size: 1rem;
+  border-radius: 8px;
+  width: 200px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.irrigation-status-btn:hover {
+  transform: scale(1.05);
+  background-color: #2ecc71; /* Slightly brighter green */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+.irrigation-status-btn.active {
+  background-color: #28a745;
+  color: white;
+}
+
+.irrigation-status-btn.inactive {
+  background-color: #db3434;
+  color: #fff;
+  font-family: 
+ 
+}
+
+.irrigation-status-btn.disabled {
+  background-color: #cccccc;
+  color: #999;
+  cursor: not-allowed;
+}
+
+.timer {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: #fff;
+  font-weight: 600;
+}
+
+.timer p {
+  margin: 0;
+  padding: 0;
+}
+
+.irrigation-status-container.dark-mode{
+  padding: 20px;
+  text-align: center;
+  background:#333;
+  border-radius: 10px;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  max-width: 250px;
+  flex: 1 1 auto;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+ 
+.irrigation-status-btn.dark-button {
+ background-color: black;
+ color: #ffffff;
+ border: none;
+}
+ 
+.irrigation-status-container:hover.dark-mode {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  background: #4a4a4a /* Darken on hover */
+}
+ 
+.irrigation-status-btn.active.dark-mode {
+  background-color: #28a745;
+  color: white;
+}
+ 
+.irrigation-status-btn.inactive.dark-mode {
+  background-color: black;
+  color: #fff;
+ 
+}

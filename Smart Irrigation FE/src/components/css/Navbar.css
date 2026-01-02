@@ -1,0 +1,120 @@
+.dashboard-navbar {
+  background-color: #006400;
+  padding: 50px 80px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  margin-top: -12px;
+  /* bottom: 30px; */
+  width: 100%;
+  height: 103px;
+}
+.navbar-brand {
+  font-size: 1.8rem;
+  color: #ffffff;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-align: center;
+  letter-spacing: 2px;
+  text-decoration: none;
+  opacity: 0.9;
+}
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  top: 20px;
+  left: 40px;
+ }
+.greeting-text {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+.location-icon{
+  color: #ffffff;
+  font-size: 1.2 rem;
+}
+.location-text {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  top: 20px;
+  right: 40px;
+}
+.notification-icon {
+  color: #ffffff;
+  position: relative;
+  cursor: pointer;
+  transition: color 0.3s ease;
+ 
+}
+.notification-icon:hover {
+  color: #facc15;
+  transform: scale(1.1);
+}
+.notification-badge {
+  position: absolute;
+  top: -10px;
+  right: -10px;
+  background-color: #ef4444;
+  color: white;
+  border-radius: 50%;
+  padding: 3px 7px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  border: 1px solid #1f2937;
+}
+ 
+.logout-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+ 
+.logout-icon {
+  color: white;
+  font-size: 1.5rem;
+}
+ 
+.logout-label {
+  color: white;
+  font-size: 1rem;
+  font-weight: bold;
+  transition: color 0.3s ease;
+ 
+}
+ 
+.logout-container:hover {
+  color: #facc15;
+  transform: scale(1.1);
+}
+ 
+.logout-container:hover .logout-label {
+  color: #facc15;
+  transform: scale(1.1);
+}
+
+.dashboard-navbar.dark-navbar {
+  background-color: #333;
+  color: #f5f5f5;
+ }
+ .notification-icon.dark-mode {
+  color: #ffcc00;
+ }
+ .theme-toggle-icon {
+  cursor: pointer;
+ }
+ .theme-toggle-icon svg {
+  color: #f5f5f5;
+ }
